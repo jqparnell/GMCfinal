@@ -257,7 +257,7 @@ h1 em {
 
 .note-card {
   position: absolute;
-  width: min(220px, 29%);
+  width: min(400px, 25%);
   padding: 12px 14px 13px;
   border: 1px solid rgb(255 255 255 / 72%);
   background: rgb(250 249 245 / 94%);
@@ -304,7 +304,17 @@ h1 em {
 
 .note-card[data-position="top-left"] {
   top: 12%;
-  left: 9%;
+  left: 25%;
+}
+
+.note-card[data-position="lab-rat"] {
+  top: 12%;
+  left: 15%;
+}
+
+.note-card[data-position="tag-your-shit"] {
+  top: 12%;
+  left: 32%;
 }
 
 .note-card[data-position="top-right"] {
@@ -312,9 +322,25 @@ h1 em {
   right: 8%;
 }
 
+.note-card[data-position="invisible-ink"] {
+  top: 6%;
+  right: 23%;
+}
+
+.note-card[data-position="misinformation"] {
+  top: 5%;
+  right: 8%;
+}
+
+
 .note-card[data-position="middle-left"] {
   top: 43%;
   left: 23%;
+}
+
+.note-card[data-position="fandom-etiquette"] {
+  top: 3%;
+  left: 28%;
 }
 
 .note-card[data-position="middle-right"] {
@@ -322,9 +348,29 @@ h1 em {
   right: 16%;
 }
 
+.note-card[data-position="the-dude-nobody-invited"] {
+  top: 30%;
+  right: 0%;
+}
+
+.note-card[data-position="become-unmarketable"] {
+  top: 46%;
+  right: 10%;
+}
+
 .note-card[data-position="bottom-left"] {
   bottom: 13%;
-  left: 8%;
+  left: 4%;
+}
+
+.note-card[data-position="wall-of-bullshit"] {
+  bottom: 13%;
+  left: 0%;
+}
+
+.note-card[data-position="block-by-block"] {
+  bottom: 1%;
+  left: 3%;
 }
 
 .note-card[data-position="bottom-right"] {
@@ -332,15 +378,20 @@ h1 em {
   bottom: 13%;
 }
 
+.note-card[data-position="etiquette"] {
+  right: 48%;
+  bottom: 0%;
+}
+
 .image-credit {
   position: absolute;
   z-index: 3;
   bottom: 8px;
   left: 10px;
-  color: rgb(255 255 255 / 75%);
+  color: rgba(158, 158, 158, 0.75);
   font-size: 8px;
   letter-spacing: 0.04em;
-  text-shadow: 0 1px 5px rgb(0 0 0 / 45%);
+  text-shadow: 10 1px 5px rgb(0 0 0 / 45%);
 }
 
 .gallery-footer {
