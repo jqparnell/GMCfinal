@@ -6,7 +6,7 @@ const scenes = [
     description:
       "WRITE FINDINGS HERE",
     image:
-      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85",
+      "",
     alt: "IMAGE DESC",
     credit: "CREDIT HERE",
     notes: [
@@ -22,7 +22,7 @@ const scenes = [
     description:
       "WRITE FINDINGS HERE",
     image:
-      "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1800&q=85",
+      "",
     alt: "IMAGE DESC",
     credit: "CREDIT HERE",
     notes: [
@@ -38,7 +38,7 @@ const scenes = [
     description:
       "WRITE FINDINGS HERE",
     image:
-      "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=85",
+      "",
     alt: "IMAGE DESC",
     credit: "CREDIT HERE",
     notes: [
